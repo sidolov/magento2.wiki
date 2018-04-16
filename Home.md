@@ -1,3 +1,3 @@
 Welcome to the sidolov/magento2 wiki!
 
-<img src="/images/maintainers.svg">
+[[/images/maintainers.svg|test]]
